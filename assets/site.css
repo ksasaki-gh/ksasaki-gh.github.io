@@ -1,0 +1,80 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #1b2b2a;
+    background: #f5f8f6;
+    line-height: 1.65;
+    --muted: #435c57;
+    --accent: #155c4d;
+    --border: #cbdad4;
+    --surface: #fff;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+.shell {
+    width: min(64rem, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+.site-header { border-bottom: 1px solid var(--border); }
+.site-header .shell { padding-block: 1rem; }
+.site-name { font-weight: 750; text-decoration: none; }
+.site-name:hover { text-decoration: underline; }
+main { padding-block: clamp(2.5rem, 6vw, 5rem) 3rem; }
+h1, h2, h3, p { margin-top: 0; }
+h1 {
+    margin-bottom: .6rem;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+h2, h3 { font-size: 1.35rem; line-height: 1.4; margin-bottom: .55rem; }
+.lede { max-width: 38rem; color: var(--muted); font-size: 1.1rem; }
+.catalog { margin-top: 2.5rem; }
+.apps {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.app-card, .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+}
+
+.app-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    padding: clamp(1.1rem, 3vw, 1.75rem);
+    border-top: 5px solid var(--app-color);
+}
+
+.dango { --app-color: #679376; }
+.prekuji { --app-color: #c16d89; }
+.app-card p { color: var(--muted); margin-bottom: 1.35rem; }
+.app-link { margin-top: auto; align-self: start; }
+.article { max-width: 46rem; }
+.panel { margin-top: 1.3rem; padding: clamp(1rem, 4vw, 1.7rem); }
+.panel > :last-child { margin-bottom: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: .65rem 1.2rem; align-items: center; }
+.store-link {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: .55rem .85rem;
+    border-radius: .5rem;
+    font-weight: 700;
+}
+
+@media (max-width: 36rem) {
+    .apps { grid-template-columns: 1fr; }
+}

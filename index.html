@@ -1,80 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DangoStack</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            line-height: 1.7;
-            color: #222;
-            background: #fafafa;
-        }
-
-        h1 {
-            margin-bottom: 8px;
-        }
-
-        .subtitle {
-            color: #666;
-            margin-bottom: 40px;
-        }
-
-        section {
-            margin-bottom: 36px;
-        }
-
-        a {
-            color: #0066cc;
-        }
-
-        footer {
-            margin-top: 60px;
-            padding-top: 20px;
-            border-top: 1px solid #ddd;
-            color: #777;
-            font-size: 14px;
-        }
-    </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="DangoStackとプレくじのアプリ紹介、プライバシーポリシー、サポート情報。">
+    <title>KSasaki Apps</title>
+    <link rel="stylesheet" href="assets/site.css">
 </head>
-
 <body>
-
-    <h1>DangoStack</h1>
-    <p class="subtitle">Simple stacking game for iPhone</p>
-
-    <section>
-        <h2>About</h2>
-        <p>
-            DangoStackは、タイミングよく棒を止めながら
-            団子を積み上げていくシンプルなiOSゲームです。
-        </p>
-
-        <p>
-            DangoStack is a simple iOS game where you stack dango
-            by stopping moving bars at the right timing.
-        </p>
-    </section>
-
-    <section>
-        <h2>Information</h2>
-
-        <p>
-            <a href="privacy.html">Privacy Policy / プライバシーポリシー</a>
-        </p>
-
-        <p>
-            <a href="support.html">Support / サポート</a>
-        </p>
-    </section>
-
-    <footer>
-        <p>© 2026 ks</p>
-    </footer>
-
+    <header class="site-header">
+        <div class="shell"><a class="site-name" href="./">KSasaki Apps</a></div>
+    </header>
+    <main class="shell">
+        <h1>KSasaki Apps</h1>
+        <p class="lede">iPhoneアプリの紹介、プライバシーポリシー、サポート情報を掲載しています。</p>
+        <p class="lede" lang="en">iPhone apps, privacy policies, and support.</p>
+        <section class="catalog" aria-labelledby="catalog-title">
+            <h2 id="catalog-title">アプリ一覧 / <span lang="en">Apps</span></h2>
+            <ul class="apps">
+                <li>
+                    <article class="app-card dango">
+                        <h3>DangoStack</h3>
+                        <p>タイミングよく棒を止めて、団子を積み上げるゲーム。</p>
+                        <p lang="en">Stack dango by stopping moving bars at the right moment.</p>
+                        <a class="app-link" href="dangostack/">DangoStackの紹介 / <span lang="en">About</span> →</a>
+                    </article>
+                </li>
+                <li>
+                    <article class="app-card prekuji">
+                        <h3>プレくじ</h3>
+                        <p>プレゼント交換の組み合わせを抽選し、結果をQRコードで共有。</p>
+                        <p lang="en">Draw names for a gift exchange and share results with QR codes.</p>
+                        <a class="app-link" href="prekuji/">プレくじの紹介 / <span lang="en">About Prekuji</span> →</a>
+                    </article>
+                </li>
+            </ul>
+        </section>
+    </main>
 </body>
 </html>
